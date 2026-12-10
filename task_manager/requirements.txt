@@ -1,0 +1,10 @@
+fastapi>=0.115            # web framework
+uvicorn>=0.30             # ASGI server that runs the app
+sqlalchemy>=2.0           # ORM / database toolkit
+pydantic[email]>=2.7      # validation (+ EmailStr support)
+pydantic-settings>=2.3    # settings from environment variables / .env
+pyjwt>=2.9                # JSON Web Tokens
+pwdlib[argon2]>=0.2       # password hashing (Argon2)
+python-multipart>=0.0.9   # form parsing for the OAuth2 login form
+httpx2                    # HTTP client used by FastAPI's TestClient
+pytest>=8.0

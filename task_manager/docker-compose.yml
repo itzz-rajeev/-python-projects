@@ -1,0 +1,17 @@
+# Local PostgreSQL for development:  docker compose up -d
+# Matches: DATABASE_URL=postgresql+psycopg://tasks:tasks@localhost:5432/tasks
+# (These credentials are for a local throwaway database only.)
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: tasks
+      POSTGRES_PASSWORD: tasks
+      POSTGRES_DB: tasks
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
