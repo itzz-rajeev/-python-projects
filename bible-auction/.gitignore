@@ -1,0 +1,9 @@
+# local dev database cluster (scripts/local-postgres.sh)
+.local-pg/
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.env
+*.log
+backend/src/main/resources/static/
+*.tsbuildinfo

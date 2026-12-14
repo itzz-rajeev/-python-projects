@@ -1,0 +1,1553 @@
+[
+  {
+    "id": "BC-001",
+    "category": "Bible Characters",
+    "difficulty": "EASY",
+    "question": "Who defeated the giant Goliath with a sling and a stone?",
+    "answer": "David",
+    "acceptedAnswers": [
+      "King David"
+    ],
+    "explanation": "The young shepherd David struck Goliath with a stone from his sling and the giant fell.",
+    "reference": "1 Samuel 17:49-50",
+    "hint": "He was the youngest son of Jesse."
+  },
+  {
+    "id": "BC-002",
+    "category": "Bible Characters",
+    "difficulty": "EASY",
+    "question": "Who built an ark to save his family and the animals from the great flood?",
+    "answer": "Noah",
+    "acceptedAnswers": [],
+    "explanation": "God told Noah to build an ark of gopher wood before sending the flood.",
+    "reference": "Genesis 6:13-14",
+    "hint": "His sons were Shem, Ham and Japheth."
+  },
+  {
+    "id": "BC-003",
+    "category": "Bible Characters",
+    "difficulty": "EASY",
+    "question": "Which prophet was swallowed by a great fish after running away from God?",
+    "answer": "Jonah",
+    "acceptedAnswers": [
+      "Jonas"
+    ],
+    "explanation": "Jonah fled from God's call to Nineveh and spent three days and nights inside a great fish.",
+    "reference": "Jonah 1:17",
+    "hint": "He was sent to preach in Nineveh."
+  },
+  {
+    "id": "BC-004",
+    "category": "Bible Characters",
+    "difficulty": "MEDIUM",
+    "question": "Which disciple denied knowing Jesus three times before the rooster crowed?",
+    "answer": "Peter",
+    "acceptedAnswers": [
+      "Simon Peter",
+      "Simon",
+      "Cephas"
+    ],
+    "explanation": "Peter denied Jesus three times in the high priest's courtyard, just as Jesus had predicted.",
+    "reference": "Luke 22:54-62",
+    "hint": "He was a fisherman and the brother of Andrew."
+  },
+  {
+    "id": "BC-005",
+    "category": "Bible Characters",
+    "difficulty": "MEDIUM",
+    "question": "Who was sold into slavery by his brothers and later became a ruler in Egypt?",
+    "answer": "Joseph",
+    "acceptedAnswers": [],
+    "explanation": "Joseph's brothers sold him to traders; years later Pharaoh set him over all the land of Egypt.",
+    "reference": "Genesis 37:28; 41:41",
+    "hint": "His father gave him a special coat."
+  },
+  {
+    "id": "BC-006",
+    "category": "Bible Characters",
+    "difficulty": "MEDIUM",
+    "question": "What was the name of the son born to Abraham when Abraham was 100 years old?",
+    "answer": "Isaac",
+    "acceptedAnswers": [],
+    "explanation": "Abraham was a hundred years old when his son Isaac was born to Sarah.",
+    "reference": "Genesis 21:5",
+    "hint": "His name is linked to laughter."
+  },
+  {
+    "id": "BC-007",
+    "category": "Bible Characters",
+    "difficulty": "HARD",
+    "question": "Who was the father of John the Baptist?",
+    "answer": "Zechariah",
+    "acceptedAnswers": [
+      "Zacharias",
+      "Zachariah",
+      "Zacharia"
+    ],
+    "explanation": "The angel Gabriel told the priest Zechariah that his wife Elizabeth would bear a son named John.",
+    "reference": "Luke 1:13",
+    "hint": "He was a priest who could not speak until his son was named."
+  },
+  {
+    "id": "BC-008",
+    "category": "Bible Characters",
+    "difficulty": "HARD",
+    "question": "Who 'walked with God' and was taken by God without dying, and was the father of Methuselah?",
+    "answer": "Enoch",
+    "acceptedAnswers": [
+      "Henoch"
+    ],
+    "explanation": "Enoch walked with God, and he was not, for God took him.",
+    "reference": "Genesis 5:21-24",
+    "hint": "His name is also the name of a city built by Cain."
+  },
+  {
+    "id": "BC-009",
+    "category": "Bible Characters",
+    "difficulty": "HARD",
+    "question": "Which short tax collector climbed a sycamore tree to see Jesus?",
+    "answer": "Zacchaeus",
+    "acceptedAnswers": [
+      "Zaccheus",
+      "Zacheus",
+      "Zachaeus"
+    ],
+    "explanation": "Zacchaeus, a chief tax collector in Jericho, climbed a sycamore tree because he was small of stature.",
+    "reference": "Luke 19:1-4",
+    "hint": "Jesus invited himself to this man's house in Jericho."
+  },
+  {
+    "id": "BC-010",
+    "category": "Bible Characters",
+    "difficulty": "EXPERT",
+    "question": "Who is the oldest person recorded in the Bible, living 969 years?",
+    "answer": "Methuselah",
+    "acceptedAnswers": [
+      "Mathusala",
+      "Methuselach"
+    ],
+    "explanation": "All the days of Methuselah were nine hundred sixty-nine years.",
+    "reference": "Genesis 5:27",
+    "hint": "He was Noah's grandfather."
+  },
+  {
+    "id": "BC-011",
+    "category": "Bible Characters",
+    "difficulty": "EXPERT",
+    "question": "Who was chosen by lot to replace Judas Iscariot among the twelve apostles?",
+    "answer": "Matthias",
+    "acceptedAnswers": [
+      "Mathias"
+    ],
+    "explanation": "The apostles cast lots between Joseph called Barsabbas and Matthias, and the lot fell on Matthias.",
+    "reference": "Acts 1:23-26",
+    "hint": "The other candidate was Joseph called Barsabbas."
+  },
+  {
+    "id": "MI-001",
+    "category": "Miracles",
+    "difficulty": "EASY",
+    "question": "At what kind of celebration did Jesus turn water into wine?",
+    "answer": "A wedding",
+    "acceptedAnswers": [
+      "Wedding",
+      "Wedding at Cana",
+      "Cana",
+      "Marriage",
+      "Wedding feast",
+      "Marriage feast"
+    ],
+    "explanation": "Jesus' first sign was turning water into wine at a wedding in Cana of Galilee.",
+    "reference": "John 2:1-11",
+    "hint": "It took place in Cana of Galilee."
+  },
+  {
+    "id": "MI-002",
+    "category": "Miracles",
+    "difficulty": "EASY",
+    "question": "Which sea did God part so the Israelites could cross on dry ground?",
+    "answer": "Red Sea",
+    "acceptedAnswers": [
+      "Sea of Reeds",
+      "Reed Sea"
+    ],
+    "explanation": "Moses stretched out his hand over the sea and the waters were divided.",
+    "reference": "Exodus 14:21-22; 15:4",
+    "hint": "Pharaoh's army drowned in it."
+  },
+  {
+    "id": "MI-003",
+    "category": "Miracles",
+    "difficulty": "EASY",
+    "question": "How many loaves of bread did Jesus use to feed the five thousand?",
+    "answer": "Five",
+    "acceptedAnswers": [
+      "5",
+      "Five loaves"
+    ],
+    "explanation": "With five loaves and two fish Jesus fed about five thousand men, besides women and children.",
+    "reference": "Matthew 14:17-21",
+    "hint": "There were also two fish."
+  },
+  {
+    "id": "MI-004",
+    "category": "Miracles",
+    "difficulty": "MEDIUM",
+    "question": "What did Jesus walk on to reach his disciples' boat during the night?",
+    "answer": "Water",
+    "acceptedAnswers": [
+      "The sea",
+      "Sea",
+      "The lake",
+      "Lake",
+      "Waves",
+      "Sea of Galilee"
+    ],
+    "explanation": "In the fourth watch of the night Jesus came to the disciples walking on the sea.",
+    "reference": "Matthew 14:25",
+    "hint": "Peter briefly did it too."
+  },
+  {
+    "id": "MI-005",
+    "category": "Miracles",
+    "difficulty": "MEDIUM",
+    "question": "Whom did Jesus raise from the dead after he had been in the tomb four days?",
+    "answer": "Lazarus",
+    "acceptedAnswers": [
+      "Lazarus of Bethany"
+    ],
+    "explanation": "Jesus called 'Lazarus, come forth' and the man who had died came out.",
+    "reference": "John 11:39-44",
+    "hint": "His sisters were Mary and Martha."
+  },
+  {
+    "id": "MI-006",
+    "category": "Miracles",
+    "difficulty": "MEDIUM",
+    "question": "On Mount Carmel, what fell from heaven and consumed Elijah's sacrifice?",
+    "answer": "Fire",
+    "acceptedAnswers": [
+      "Fire from heaven",
+      "Fire of the Lord",
+      "The fire of the Lord"
+    ],
+    "explanation": "The fire of the Lord fell and consumed the burnt sacrifice, the wood, the stones and the dust.",
+    "reference": "1 Kings 18:38",
+    "hint": "The prophets of Baal could not produce it."
+  },
+  {
+    "id": "MI-007",
+    "category": "Miracles",
+    "difficulty": "HARD",
+    "question": "Which prophet made an iron axe head float on the Jordan River?",
+    "answer": "Elisha",
+    "acceptedAnswers": [
+      "Eliseus"
+    ],
+    "explanation": "Elisha cut a stick and threw it in, and the iron axe head floated.",
+    "reference": "2 Kings 6:5-7",
+    "hint": "He received a double portion of Elijah's spirit."
+  },
+  {
+    "id": "MI-008",
+    "category": "Miracles",
+    "difficulty": "HARD",
+    "question": "Whose shadow did people hope would fall on the sick as he passed by, to heal them?",
+    "answer": "Peter",
+    "acceptedAnswers": [
+      "Simon Peter",
+      "Simon",
+      "Cephas"
+    ],
+    "explanation": "People carried the sick into the streets so that at least Peter's shadow might fall on some of them.",
+    "reference": "Acts 5:15",
+    "hint": "He preached the sermon on the day of Pentecost."
+  },
+  {
+    "id": "MI-009",
+    "category": "Miracles",
+    "difficulty": "HARD",
+    "question": "Which Syrian army commander was healed of leprosy after washing seven times in the Jordan?",
+    "answer": "Naaman",
+    "acceptedAnswers": [],
+    "explanation": "Naaman dipped himself seven times in the Jordan and his flesh was restored like a child's.",
+    "reference": "2 Kings 5:14",
+    "hint": "A captive Israelite servant girl told his wife about the prophet."
+  },
+  {
+    "id": "MI-010",
+    "category": "Miracles",
+    "difficulty": "EXPERT",
+    "question": "Which leader prayed for the sun to stand still during a battle at Gibeon?",
+    "answer": "Joshua",
+    "acceptedAnswers": [
+      "Josue"
+    ],
+    "explanation": "Joshua said 'Sun, stand still upon Gibeon' and the sun stayed until the nation had avenged itself.",
+    "reference": "Joshua 10:12-13",
+    "hint": "He succeeded Moses."
+  },
+  {
+    "id": "MI-011",
+    "category": "Miracles",
+    "difficulty": "EXPERT",
+    "question": "Whose mother-in-law did Jesus heal of a fever in Capernaum?",
+    "answer": "Peter",
+    "acceptedAnswers": [
+      "Simon Peter",
+      "Simon",
+      "Cephas"
+    ],
+    "explanation": "Jesus took the hand of Simon's mother-in-law and the fever left her.",
+    "reference": "Mark 1:29-31",
+    "hint": "The house also belonged to his brother Andrew."
+  },
+  {
+    "id": "OT-001",
+    "category": "Old Testament",
+    "difficulty": "EASY",
+    "question": "On which day of creation did God rest?",
+    "answer": "The seventh day",
+    "acceptedAnswers": [
+      "Seventh",
+      "7",
+      "7th",
+      "Seventh day",
+      "7th day",
+      "Sabbath"
+    ],
+    "explanation": "On the seventh day God ended his work and rested.",
+    "reference": "Genesis 2:2",
+    "hint": "It comes after six days of work."
+  },
+  {
+    "id": "OT-002",
+    "category": "Old Testament",
+    "difficulty": "EASY",
+    "question": "What is the first book of the Bible?",
+    "answer": "Genesis",
+    "acceptedAnswers": [],
+    "explanation": "Genesis, meaning 'origin', opens with the creation account.",
+    "reference": "Genesis 1:1",
+    "hint": "It begins 'In the beginning'."
+  },
+  {
+    "id": "OT-003",
+    "category": "Old Testament",
+    "difficulty": "EASY",
+    "question": "Who was the first man God created?",
+    "answer": "Adam",
+    "acceptedAnswers": [],
+    "explanation": "God formed man from the dust of the ground and breathed into him the breath of life.",
+    "reference": "Genesis 2:7; 2:19-20",
+    "hint": "He named all the animals."
+  },
+  {
+    "id": "OT-004",
+    "category": "Old Testament",
+    "difficulty": "MEDIUM",
+    "question": "How many plagues did God send on Egypt?",
+    "answer": "Ten",
+    "acceptedAnswers": [
+      "10"
+    ],
+    "explanation": "From water turned to blood to the death of the firstborn, Egypt suffered ten plagues.",
+    "reference": "Exodus 7-12",
+    "hint": "The last one was the death of the firstborn."
+  },
+  {
+    "id": "OT-005",
+    "category": "Old Testament",
+    "difficulty": "MEDIUM",
+    "question": "What did Esau sell to his brother Jacob for a bowl of stew?",
+    "answer": "His birthright",
+    "acceptedAnswers": [
+      "Birthright",
+      "Birth right"
+    ],
+    "explanation": "Esau, faint with hunger, sold his birthright to Jacob for bread and lentil stew.",
+    "reference": "Genesis 25:33-34",
+    "hint": "It belonged to the firstborn son."
+  },
+  {
+    "id": "OT-006",
+    "category": "Old Testament",
+    "difficulty": "MEDIUM",
+    "question": "How many years did Israel wander in the wilderness?",
+    "answer": "Forty",
+    "acceptedAnswers": [
+      "40",
+      "Forty years",
+      "40 years"
+    ],
+    "explanation": "Because of unbelief, Israel wandered in the wilderness forty years, one year for each day of spying out the land.",
+    "reference": "Numbers 14:33-34",
+    "hint": "One year for each day the spies spent in Canaan."
+  },
+  {
+    "id": "OT-007",
+    "category": "Old Testament",
+    "difficulty": "HARD",
+    "question": "Which son of Noah was the father of Canaan?",
+    "answer": "Ham",
+    "acceptedAnswers": [
+      "Cham"
+    ],
+    "explanation": "Ham was the father of Canaan.",
+    "reference": "Genesis 9:18",
+    "hint": "He was neither Shem nor Japheth."
+  },
+  {
+    "id": "OT-008",
+    "category": "Old Testament",
+    "difficulty": "HARD",
+    "question": "Which Old Testament book never mentions God by name?",
+    "answer": "Esther",
+    "acceptedAnswers": [
+      "Book of Esther",
+      "Hester"
+    ],
+    "explanation": "The Hebrew text of Esther never names God, though His providence runs through the story.",
+    "reference": "Esther 1-10",
+    "hint": "It tells of a Jewish queen of Persia."
+  },
+  {
+    "id": "OT-009",
+    "category": "Old Testament",
+    "difficulty": "HARD",
+    "question": "What did Lot's wife become when she looked back at Sodom?",
+    "answer": "A pillar of salt",
+    "acceptedAnswers": [
+      "Pillar of salt",
+      "Salt",
+      "Salt pillar"
+    ],
+    "explanation": "Lot's wife looked back from behind him and became a pillar of salt.",
+    "reference": "Genesis 19:26",
+    "hint": "It is something you would put on food."
+  },
+  {
+    "id": "OT-010",
+    "category": "Old Testament",
+    "difficulty": "EXPERT",
+    "question": "Which king of Salem and priest of God Most High blessed Abram?",
+    "answer": "Melchizedek",
+    "acceptedAnswers": [
+      "Melchisedec",
+      "Melchisedek",
+      "Melchizedec"
+    ],
+    "explanation": "Melchizedek brought out bread and wine and blessed Abram, who gave him a tenth of everything.",
+    "reference": "Genesis 14:18-20",
+    "hint": "Hebrews compares Jesus to his priesthood."
+  },
+  {
+    "id": "OT-011",
+    "category": "Old Testament",
+    "difficulty": "EXPERT",
+    "question": "Which two sons of Aaron died after offering unauthorized ('strange') fire to the Lord?",
+    "answer": "Nadab and Abihu",
+    "acceptedAnswers": [
+      "Abihu and Nadab",
+      "Nadab Abihu",
+      "Nadab & Abihu"
+    ],
+    "explanation": "Nadab and Abihu offered strange fire which the Lord had not commanded, and fire came out and devoured them.",
+    "reference": "Leviticus 10:1-2",
+    "hint": "They were Aaron's two eldest sons."
+  },
+  {
+    "id": "NT-001",
+    "category": "New Testament",
+    "difficulty": "EASY",
+    "question": "How many apostles did Jesus originally choose?",
+    "answer": "Twelve",
+    "acceptedAnswers": [
+      "12",
+      "The twelve"
+    ],
+    "explanation": "Jesus appointed twelve to be with him and to send them out to preach.",
+    "reference": "Mark 3:14",
+    "hint": "Same number as the tribes of Israel."
+  },
+  {
+    "id": "NT-002",
+    "category": "New Testament",
+    "difficulty": "EASY",
+    "question": "What is the last book of the Bible?",
+    "answer": "Revelation",
+    "acceptedAnswers": [
+      "Revelations",
+      "Book of Revelation",
+      "The Revelation",
+      "Apocalypse",
+      "Revelation of John"
+    ],
+    "explanation": "The Revelation of Jesus Christ, given to John, closes the New Testament.",
+    "reference": "Revelation 1:1",
+    "hint": "It describes a new heaven and a new earth."
+  },
+  {
+    "id": "NT-003",
+    "category": "New Testament",
+    "difficulty": "EASY",
+    "question": "Who betrayed Jesus for thirty pieces of silver?",
+    "answer": "Judas Iscariot",
+    "acceptedAnswers": [
+      "Judas"
+    ],
+    "explanation": "Judas Iscariot agreed with the chief priests to hand Jesus over for thirty pieces of silver.",
+    "reference": "Matthew 26:14-16",
+    "hint": "He identified Jesus with a kiss."
+  },
+  {
+    "id": "NT-004",
+    "category": "New Testament",
+    "difficulty": "MEDIUM",
+    "question": "On the road to which city did Saul meet the risen Jesus in a blinding light?",
+    "answer": "Damascus",
+    "acceptedAnswers": [],
+    "explanation": "As Saul neared Damascus a light from heaven flashed around him.",
+    "reference": "Acts 9:3-4",
+    "hint": "It is the capital of modern Syria."
+  },
+  {
+    "id": "NT-005",
+    "category": "New Testament",
+    "difficulty": "MEDIUM",
+    "question": "Which apostle wrote the most letters in the New Testament?",
+    "answer": "Paul",
+    "acceptedAnswers": [
+      "Saul",
+      "Saul of Tarsus",
+      "Paul of Tarsus",
+      "Apostle Paul"
+    ],
+    "explanation": "Thirteen New Testament letters open by naming Paul as their author.",
+    "reference": "Romans 1:1; Galatians 1:1",
+    "hint": "He was formerly called Saul."
+  },
+  {
+    "id": "NT-006",
+    "category": "New Testament",
+    "difficulty": "MEDIUM",
+    "question": "On which feast day did the Holy Spirit come upon the disciples with tongues of fire?",
+    "answer": "Pentecost",
+    "acceptedAnswers": [
+      "Day of Pentecost",
+      "Feast of Weeks",
+      "Shavuot"
+    ],
+    "explanation": "When the day of Pentecost had fully come, the disciples were filled with the Holy Spirit.",
+    "reference": "Acts 2:1-4",
+    "hint": "Its name means 'fiftieth'."
+  },
+  {
+    "id": "NT-007",
+    "category": "New Testament",
+    "difficulty": "HARD",
+    "question": "Who was the first Christian martyr, stoned while Saul looked on?",
+    "answer": "Stephen",
+    "acceptedAnswers": [
+      "Saint Stephen",
+      "Steven"
+    ],
+    "explanation": "Stephen prayed for his killers as he was stoned; Saul consented to his death.",
+    "reference": "Acts 7:58-60; 8:1",
+    "hint": "He was one of the seven chosen to serve tables."
+  },
+  {
+    "id": "NT-008",
+    "category": "New Testament",
+    "difficulty": "HARD",
+    "question": "On which island was John when he received the visions of Revelation?",
+    "answer": "Patmos",
+    "acceptedAnswers": [
+      "Isle of Patmos"
+    ],
+    "explanation": "John was on the isle called Patmos for the word of God and the testimony of Jesus.",
+    "reference": "Revelation 1:9",
+    "hint": "It is in the Aegean Sea."
+  },
+  {
+    "id": "NT-009",
+    "category": "New Testament",
+    "difficulty": "HARD",
+    "question": "Which young man fell asleep during Paul's long sermon and fell from a third-storey window?",
+    "answer": "Eutychus",
+    "acceptedAnswers": [
+      "Eutichus",
+      "Eutychos"
+    ],
+    "explanation": "Eutychus sank into a deep sleep and fell from the third loft, but Paul embraced him and he was alive.",
+    "reference": "Acts 20:9-12",
+    "hint": "It happened in Troas."
+  },
+  {
+    "id": "NT-010",
+    "category": "New Testament",
+    "difficulty": "EXPERT",
+    "question": "What trade did Paul share with Aquila and Priscilla?",
+    "answer": "Tentmaking",
+    "acceptedAnswers": [
+      "Tentmaker",
+      "Tent maker",
+      "Tent making",
+      "Tentmakers",
+      "Making tents",
+      "Tents"
+    ],
+    "explanation": "Paul stayed with Aquila and Priscilla in Corinth because they were tentmakers by trade, as he was.",
+    "reference": "Acts 18:1-3",
+    "hint": "They worked with fabric or leather in Corinth."
+  },
+  {
+    "id": "NT-011",
+    "category": "New Testament",
+    "difficulty": "EXPERT",
+    "question": "Who explained Isaiah to an Ethiopian official and then baptized him on the road to Gaza?",
+    "answer": "Philip",
+    "acceptedAnswers": [
+      "Philip the evangelist",
+      "Phillip"
+    ],
+    "explanation": "An angel sent Philip to the desert road, where he explained the scripture and baptized the Ethiopian.",
+    "reference": "Acts 8:26-38",
+    "hint": "He was one of the seven, later called the evangelist."
+  },
+  {
+    "id": "JL-001",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "EASY",
+    "question": "In which town was Jesus born?",
+    "answer": "Bethlehem",
+    "acceptedAnswers": [
+      "Bethlehem of Judea",
+      "Bethlehem in Judea"
+    ],
+    "explanation": "Jesus was born in Bethlehem of Judea in the days of Herod the king.",
+    "reference": "Matthew 2:1",
+    "hint": "It is called the city of David."
+  },
+  {
+    "id": "JL-002",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "EASY",
+    "question": "Who baptized Jesus in the Jordan River?",
+    "answer": "John the Baptist",
+    "acceptedAnswers": [
+      "John",
+      "John the Baptizer"
+    ],
+    "explanation": "Jesus came from Galilee to the Jordan to be baptized by John.",
+    "reference": "Matthew 3:13-17",
+    "hint": "He ate locusts and wild honey."
+  },
+  {
+    "id": "JL-003",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "EASY",
+    "question": "Which prayer, beginning 'Our Father', did Jesus teach his disciples?",
+    "answer": "The Lord's Prayer",
+    "acceptedAnswers": [
+      "Lord's Prayer",
+      "Lords Prayer",
+      "Our Father",
+      "Pater Noster"
+    ],
+    "explanation": "Jesus taught his disciples to pray 'Our Father which art in heaven...'.",
+    "reference": "Matthew 6:9-13",
+    "hint": "It is named after the one who taught it."
+  },
+  {
+    "id": "JL-004",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "MEDIUM",
+    "question": "In which town did Jesus grow up?",
+    "answer": "Nazareth",
+    "acceptedAnswers": [],
+    "explanation": "After returning from Egypt, Joseph's family settled in Nazareth of Galilee.",
+    "reference": "Matthew 2:23; Luke 2:39-40",
+    "hint": "Nathanael asked whether anything good could come from there."
+  },
+  {
+    "id": "JL-005",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "MEDIUM",
+    "question": "In Jesus' parable, who stopped to help the man beaten by robbers on the road to Jericho?",
+    "answer": "A Samaritan",
+    "acceptedAnswers": [
+      "Samaritan",
+      "The Good Samaritan",
+      "Good Samaritan"
+    ],
+    "explanation": "A priest and a Levite passed by, but a Samaritan had compassion on the man.",
+    "reference": "Luke 10:30-37",
+    "hint": "Jews and his people did not usually get along."
+  },
+  {
+    "id": "JL-006",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "MEDIUM",
+    "question": "How many days did Jesus fast in the wilderness before being tempted?",
+    "answer": "Forty",
+    "acceptedAnswers": [
+      "40",
+      "Forty days",
+      "40 days",
+      "Forty days and forty nights"
+    ],
+    "explanation": "Jesus fasted forty days and forty nights and was afterward hungry.",
+    "reference": "Matthew 4:1-2",
+    "hint": "The same number as the years Israel wandered."
+  },
+  {
+    "id": "JL-007",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "HARD",
+    "question": "In which garden did Jesus pray on the night he was arrested?",
+    "answer": "Gethsemane",
+    "acceptedAnswers": [
+      "Garden of Gethsemane"
+    ],
+    "explanation": "Jesus went with his disciples to a place called Gethsemane and prayed.",
+    "reference": "Matthew 26:36",
+    "hint": "It was near the Mount of Olives."
+  },
+  {
+    "id": "JL-008",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "HARD",
+    "question": "Who was made to carry Jesus' cross on the way to the crucifixion?",
+    "answer": "Simon of Cyrene",
+    "acceptedAnswers": [
+      "Simon",
+      "Simon the Cyrenian",
+      "Simon the Cyrene"
+    ],
+    "explanation": "The soldiers seized Simon, a Cyrenian coming in from the country, and laid the cross on him.",
+    "reference": "Luke 23:26",
+    "hint": "He came from a city in North Africa."
+  },
+  {
+    "id": "JL-009",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "HARD",
+    "question": "Which Pharisee came to Jesus by night and was told he must be born again?",
+    "answer": "Nicodemus",
+    "acceptedAnswers": [
+      "Nikodemus"
+    ],
+    "explanation": "Nicodemus, a ruler of the Jews, came to Jesus by night; Jesus told him he must be born again.",
+    "reference": "John 3:1-7",
+    "hint": "He later helped bury Jesus."
+  },
+  {
+    "id": "JL-010",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "EXPERT",
+    "question": "How old was Jesus when his parents found him in the temple talking with the teachers?",
+    "answer": "Twelve",
+    "acceptedAnswers": [
+      "12",
+      "12 years old",
+      "Twelve years old"
+    ],
+    "explanation": "When Jesus was twelve years old, the family went up to Jerusalem for Passover.",
+    "reference": "Luke 2:42-46",
+    "hint": "Just under a teenager."
+  },
+  {
+    "id": "JL-011",
+    "category": "Jesus' Life and Teachings",
+    "difficulty": "EXPERT",
+    "question": "What two-word sentence is the shortest verse in most English Bibles?",
+    "answer": "Jesus wept",
+    "acceptedAnswers": [
+      "Jesus cried"
+    ],
+    "explanation": "At the tomb of Lazarus, Jesus wept.",
+    "reference": "John 11:35",
+    "hint": "It happened at the tomb of Lazarus."
+  },
+  {
+    "id": "BL-001",
+    "category": "Bible Locations",
+    "difficulty": "EASY",
+    "question": "In which garden did Adam and Eve first live?",
+    "answer": "Eden",
+    "acceptedAnswers": [
+      "Garden of Eden"
+    ],
+    "explanation": "The Lord God planted a garden eastward in Eden and put the man there.",
+    "reference": "Genesis 2:8",
+    "hint": "Four rivers flowed from it."
+  },
+  {
+    "id": "BL-002",
+    "category": "Bible Locations",
+    "difficulty": "EASY",
+    "question": "Which city's walls fell down after Israel marched around it for seven days?",
+    "answer": "Jericho",
+    "acceptedAnswers": [],
+    "explanation": "The people shouted, the trumpets sounded, and the wall of Jericho fell down flat.",
+    "reference": "Joshua 6:15-20",
+    "hint": "Rahab lived in its wall."
+  },
+  {
+    "id": "BL-003",
+    "category": "Bible Locations",
+    "difficulty": "EASY",
+    "question": "In which river was Jesus baptized?",
+    "answer": "Jordan",
+    "acceptedAnswers": [
+      "Jordan River",
+      "River Jordan"
+    ],
+    "explanation": "Jesus came from Nazareth and was baptized by John in the Jordan.",
+    "reference": "Mark 1:9",
+    "hint": "Naaman washed in it seven times."
+  },
+  {
+    "id": "BL-004",
+    "category": "Bible Locations",
+    "difficulty": "MEDIUM",
+    "question": "On which mountain did Moses receive the Ten Commandments?",
+    "answer": "Mount Sinai",
+    "acceptedAnswers": [
+      "Sinai",
+      "Horeb",
+      "Mount Horeb"
+    ],
+    "explanation": "The Lord gave Moses two tablets of testimony on Mount Sinai.",
+    "reference": "Exodus 19:20; 31:18",
+    "hint": "Also called Horeb."
+  },
+  {
+    "id": "BL-005",
+    "category": "Bible Locations",
+    "difficulty": "MEDIUM",
+    "question": "Where did Noah's ark come to rest?",
+    "answer": "The mountains of Ararat",
+    "acceptedAnswers": [
+      "Ararat",
+      "Mount Ararat",
+      "Mountains of Ararat"
+    ],
+    "explanation": "The ark rested in the seventh month upon the mountains of Ararat.",
+    "reference": "Genesis 8:4",
+    "hint": "Today it lies in eastern Turkey."
+  },
+  {
+    "id": "BL-006",
+    "category": "Bible Locations",
+    "difficulty": "MEDIUM",
+    "question": "What was the name of the city and tower where God confused the people's language?",
+    "answer": "Babel",
+    "acceptedAnswers": [
+      "Tower of Babel",
+      "Babylon"
+    ],
+    "explanation": "Its name was called Babel, because there the Lord confused the language of all the earth.",
+    "reference": "Genesis 11:9",
+    "hint": "Its name sounds like 'babble'."
+  },
+  {
+    "id": "BL-007",
+    "category": "Bible Locations",
+    "difficulty": "HARD",
+    "question": "To which great city did God send Jonah to preach?",
+    "answer": "Nineveh",
+    "acceptedAnswers": [
+      "Niniveh",
+      "Ninevah"
+    ],
+    "explanation": "God told Jonah to go to Nineveh, that great city, and cry against it.",
+    "reference": "Jonah 1:2",
+    "hint": "It was the capital of Assyria."
+  },
+  {
+    "id": "BL-008",
+    "category": "Bible Locations",
+    "difficulty": "HARD",
+    "question": "In which city were the disciples first called Christians?",
+    "answer": "Antioch",
+    "acceptedAnswers": [
+      "Antioch in Syria",
+      "Syrian Antioch"
+    ],
+    "explanation": "The disciples were called Christians first in Antioch.",
+    "reference": "Acts 11:26",
+    "hint": "Barnabas and Saul taught there for a year."
+  },
+  {
+    "id": "BL-009",
+    "category": "Bible Locations",
+    "difficulty": "HARD",
+    "question": "What was the name of the 'place of a skull' where Jesus was crucified?",
+    "answer": "Golgotha",
+    "acceptedAnswers": [
+      "Calvary",
+      "Golgatha"
+    ],
+    "explanation": "Jesus went out bearing his cross to the place called the place of a skull, in Hebrew Golgotha.",
+    "reference": "John 19:17",
+    "hint": "Its Latin name is Calvary."
+  },
+  {
+    "id": "BL-010",
+    "category": "Bible Locations",
+    "difficulty": "EXPERT",
+    "question": "In which city did Paul find an altar inscribed 'To an unknown god'?",
+    "answer": "Athens",
+    "acceptedAnswers": [],
+    "explanation": "Standing in the Areopagus, Paul told the Athenians about the God they worshipped as unknown.",
+    "reference": "Acts 17:22-23",
+    "hint": "It was famous for its philosophers."
+  },
+  {
+    "id": "BL-011",
+    "category": "Bible Locations",
+    "difficulty": "EXPERT",
+    "question": "Terah set out with Abram toward Canaan from which city?",
+    "answer": "Ur of the Chaldeans",
+    "acceptedAnswers": [
+      "Ur",
+      "Ur of the Chaldees",
+      "Ur of Chaldea"
+    ],
+    "explanation": "Terah took Abram, Lot and Sarai and went forth from Ur of the Chaldeans to go to Canaan.",
+    "reference": "Genesis 11:31",
+    "hint": "It is a very short name, in Mesopotamia."
+  },
+  {
+    "id": "WB-001",
+    "category": "Women in the Bible",
+    "difficulty": "EASY",
+    "question": "Who was the first woman?",
+    "answer": "Eve",
+    "acceptedAnswers": [
+      "Hava",
+      "Chava"
+    ],
+    "explanation": "Adam called his wife's name Eve, because she was the mother of all living.",
+    "reference": "Genesis 3:20",
+    "hint": "She was made from Adam's rib."
+  },
+  {
+    "id": "WB-002",
+    "category": "Women in the Bible",
+    "difficulty": "EASY",
+    "question": "Who was the mother of Jesus?",
+    "answer": "Mary",
+    "acceptedAnswers": [
+      "Virgin Mary",
+      "Mary of Nazareth",
+      "Miriam"
+    ],
+    "explanation": "The angel Gabriel told Mary she would conceive and bear a son named Jesus.",
+    "reference": "Luke 1:30-31",
+    "hint": "She was engaged to Joseph."
+  },
+  {
+    "id": "WB-003",
+    "category": "Women in the Bible",
+    "difficulty": "MEDIUM",
+    "question": "Which Moabite woman told her mother-in-law Naomi, 'Where you go, I will go'?",
+    "answer": "Ruth",
+    "acceptedAnswers": [],
+    "explanation": "Ruth refused to leave Naomi and promised that Naomi's God would be her God.",
+    "reference": "Ruth 1:16",
+    "hint": "She became the great-grandmother of King David."
+  },
+  {
+    "id": "WB-004",
+    "category": "Women in the Bible",
+    "difficulty": "MEDIUM",
+    "question": "Which Jewish queen of Persia risked her life to save her people?",
+    "answer": "Esther",
+    "acceptedAnswers": [
+      "Hadassah",
+      "Queen Esther",
+      "Hester"
+    ],
+    "explanation": "Esther went in to the king, which was against the law, saying 'If I perish, I perish.'",
+    "reference": "Esther 4:16",
+    "hint": "Her cousin Mordecai raised her."
+  },
+  {
+    "id": "WB-005",
+    "category": "Women in the Bible",
+    "difficulty": "MEDIUM",
+    "question": "Who was Abraham's wife and the mother of Isaac?",
+    "answer": "Sarah",
+    "acceptedAnswers": [
+      "Sarai",
+      "Sara"
+    ],
+    "explanation": "Sarah conceived and bore Abraham a son in his old age, and he called him Isaac.",
+    "reference": "Genesis 21:2-3",
+    "hint": "Her name was changed from Sarai."
+  },
+  {
+    "id": "WB-006",
+    "category": "Women in the Bible",
+    "difficulty": "HARD",
+    "question": "Which prophetess judged Israel and sent Barak to fight Sisera?",
+    "answer": "Deborah",
+    "acceptedAnswers": [
+      "Debora",
+      "Debbora"
+    ],
+    "explanation": "Deborah, a prophetess, judged Israel and summoned Barak to battle.",
+    "reference": "Judges 4:4-7",
+    "hint": "She held court under a palm tree."
+  },
+  {
+    "id": "WB-007",
+    "category": "Women in the Bible",
+    "difficulty": "HARD",
+    "question": "Who hid two Israelite spies on her roof in Jericho?",
+    "answer": "Rahab",
+    "acceptedAnswers": [
+      "Rachab",
+      "Raab"
+    ],
+    "explanation": "Rahab hid the spies under stalks of flax on her roof.",
+    "reference": "Joshua 2:1-6",
+    "hint": "She hung a scarlet cord from her window."
+  },
+  {
+    "id": "WB-008",
+    "category": "Women in the Bible",
+    "difficulty": "HARD",
+    "question": "According to Mark and John, who was the first to see the risen Jesus?",
+    "answer": "Mary Magdalene",
+    "acceptedAnswers": [
+      "Mary Magdalen",
+      "Magdalene",
+      "Mary of Magdala"
+    ],
+    "explanation": "Jesus appeared first to Mary Magdalene, out of whom he had cast seven devils.",
+    "reference": "Mark 16:9; John 20:14-16",
+    "hint": "She first thought he was the gardener."
+  },
+  {
+    "id": "WB-009",
+    "category": "Women in the Bible",
+    "difficulty": "HARD",
+    "question": "Which seller of purple cloth was the first recorded convert in Philippi?",
+    "answer": "Lydia",
+    "acceptedAnswers": [
+      "Lydia of Thyatira"
+    ],
+    "explanation": "The Lord opened the heart of Lydia, a seller of purple from Thyatira, and she was baptized.",
+    "reference": "Acts 16:14-15",
+    "hint": "She came from the city of Thyatira."
+  },
+  {
+    "id": "WB-010",
+    "category": "Women in the Bible",
+    "difficulty": "EXPERT",
+    "question": "Which woman killed the Canaanite commander Sisera with a tent peg?",
+    "answer": "Jael",
+    "acceptedAnswers": [
+      "Jahel",
+      "Yael"
+    ],
+    "explanation": "Jael drove a tent peg through Sisera's temple while he slept.",
+    "reference": "Judges 4:21",
+    "hint": "She was the wife of Heber the Kenite."
+  },
+  {
+    "id": "WB-011",
+    "category": "Women in the Bible",
+    "difficulty": "EXPERT",
+    "question": "Which disciple in Joppa, known for good works, did Peter raise from the dead?",
+    "answer": "Tabitha",
+    "acceptedAnswers": [
+      "Dorcas"
+    ],
+    "explanation": "Peter knelt, prayed and said 'Tabitha, arise,' and she opened her eyes.",
+    "reference": "Acts 9:36-41",
+    "hint": "Her Greek name means 'gazelle'."
+  },
+  {
+    "id": "KP-001",
+    "category": "Kings and Prophets",
+    "difficulty": "EASY",
+    "question": "Which king, famous for his wisdom, built the first temple in Jerusalem?",
+    "answer": "Solomon",
+    "acceptedAnswers": [
+      "King Solomon"
+    ],
+    "explanation": "In the fourth year of his reign, Solomon began to build the house of the Lord.",
+    "reference": "1 Kings 6:1, 14",
+    "hint": "He was David's son."
+  },
+  {
+    "id": "KP-002",
+    "category": "Kings and Prophets",
+    "difficulty": "EASY",
+    "question": "Who was the first king of Israel?",
+    "answer": "Saul",
+    "acceptedAnswers": [
+      "King Saul"
+    ],
+    "explanation": "Samuel anointed Saul as ruler over the Lord's inheritance.",
+    "reference": "1 Samuel 10:1, 24",
+    "hint": "He was from the tribe of Benjamin and stood head and shoulders above everyone."
+  },
+  {
+    "id": "KP-003",
+    "category": "Kings and Prophets",
+    "difficulty": "MEDIUM",
+    "question": "Which prophet was thrown into a den of lions?",
+    "answer": "Daniel",
+    "acceptedAnswers": [],
+    "explanation": "King Darius had Daniel cast into the den of lions, but God shut the lions' mouths.",
+    "reference": "Daniel 6:16-22",
+    "hint": "He prayed three times a day toward Jerusalem."
+  },
+  {
+    "id": "KP-004",
+    "category": "Kings and Prophets",
+    "difficulty": "MEDIUM",
+    "question": "Which prophet was taken up to heaven in a whirlwind?",
+    "answer": "Elijah",
+    "acceptedAnswers": [
+      "Elias",
+      "Elijah the Tishbite"
+    ],
+    "explanation": "A chariot of fire appeared and Elijah went up by a whirlwind into heaven.",
+    "reference": "2 Kings 2:11",
+    "hint": "His successor was Elisha."
+  },
+  {
+    "id": "KP-005",
+    "category": "Kings and Prophets",
+    "difficulty": "MEDIUM",
+    "question": "Which Babylonian king threw Shadrach, Meshach and Abednego into the fiery furnace?",
+    "answer": "Nebuchadnezzar",
+    "acceptedAnswers": [
+      "Nebuchadrezzar",
+      "Nabuchodonosor"
+    ],
+    "explanation": "Nebuchadnezzar ordered the furnace heated seven times hotter and had the three men thrown in.",
+    "reference": "Daniel 3:19-20",
+    "hint": "He also dreamed of a great statue."
+  },
+  {
+    "id": "KP-006",
+    "category": "Kings and Prophets",
+    "difficulty": "HARD",
+    "question": "Which prophet anointed both Saul and David as king?",
+    "answer": "Samuel",
+    "acceptedAnswers": [],
+    "explanation": "Samuel anointed Saul, and later anointed David in the midst of his brothers.",
+    "reference": "1 Samuel 10:1; 16:13",
+    "hint": "His mother Hannah prayed for him at Shiloh."
+  },
+  {
+    "id": "KP-007",
+    "category": "Kings and Prophets",
+    "difficulty": "HARD",
+    "question": "Which queen, wife of King Ahab, led Israel into Baal worship?",
+    "answer": "Jezebel",
+    "acceptedAnswers": [
+      "Jesebel"
+    ],
+    "explanation": "Ahab took as wife Jezebel, daughter of the king of the Sidonians, and served Baal.",
+    "reference": "1 Kings 16:31",
+    "hint": "She threatened Elijah's life."
+  },
+  {
+    "id": "KP-008",
+    "category": "Kings and Prophets",
+    "difficulty": "HARD",
+    "question": "Which prophet married Gomer as a picture of God's faithful love for Israel?",
+    "answer": "Hosea",
+    "acceptedAnswers": [
+      "Osee",
+      "Hoshea"
+    ],
+    "explanation": "The Lord told Hosea to take a wife of whoredoms, so he took Gomer.",
+    "reference": "Hosea 1:2-3",
+    "hint": "His book comes first among the Minor Prophets."
+  },
+  {
+    "id": "KP-009",
+    "category": "Kings and Prophets",
+    "difficulty": "HARD",
+    "question": "Which king of Judah began to reign at eight years old and found the Book of the Law?",
+    "answer": "Josiah",
+    "acceptedAnswers": [
+      "Josias"
+    ],
+    "explanation": "Josiah was eight when he began to reign; Hilkiah the priest found the book of the law in the temple.",
+    "reference": "2 Kings 22:1, 8",
+    "hint": "He led a great reform and Passover."
+  },
+  {
+    "id": "KP-010",
+    "category": "Kings and Prophets",
+    "difficulty": "EXPERT",
+    "question": "Which king of Judah was granted fifteen more years of life after he prayed?",
+    "answer": "Hezekiah",
+    "acceptedAnswers": [
+      "Ezekias",
+      "Hezekias"
+    ],
+    "explanation": "God told Isaiah to tell Hezekiah, 'I will add unto thy days fifteen years.'",
+    "reference": "2 Kings 20:5-6; Isaiah 38:5",
+    "hint": "The shadow on the sundial went back ten steps as a sign."
+  },
+  {
+    "id": "KP-011",
+    "category": "Kings and Prophets",
+    "difficulty": "EXPERT",
+    "question": "Which Persian king decreed that the Jews could return to rebuild the temple in Jerusalem?",
+    "answer": "Cyrus",
+    "acceptedAnswers": [
+      "Cyrus the Great",
+      "King Cyrus",
+      "Koresh"
+    ],
+    "explanation": "In his first year, Cyrus king of Persia proclaimed that the Lord's house should be rebuilt in Jerusalem.",
+    "reference": "Ezra 1:1-3",
+    "hint": "Isaiah calls him the Lord's anointed."
+  },
+  {
+    "id": "BE-001",
+    "category": "Bible Events",
+    "difficulty": "EASY",
+    "question": "What did God set in the clouds as a sign that he would never flood the whole earth again?",
+    "answer": "A rainbow",
+    "acceptedAnswers": [
+      "Rainbow",
+      "Bow",
+      "A bow",
+      "Rainbow in the clouds"
+    ],
+    "explanation": "God set his bow in the cloud as a token of his covenant with the earth.",
+    "reference": "Genesis 9:13-15",
+    "hint": "It has many colours."
+  },
+  {
+    "id": "BE-002",
+    "category": "Bible Events",
+    "difficulty": "EASY",
+    "question": "From which tree were Adam and Eve told not to eat?",
+    "answer": "The tree of the knowledge of good and evil",
+    "acceptedAnswers": [
+      "Tree of knowledge",
+      "Tree of the knowledge of good and evil",
+      "Tree of knowledge of good and evil",
+      "Knowledge of good and evil"
+    ],
+    "explanation": "God commanded the man not to eat of the tree of the knowledge of good and evil.",
+    "reference": "Genesis 2:16-17",
+    "hint": "It stood in the middle of the garden."
+  },
+  {
+    "id": "BE-003",
+    "category": "Bible Events",
+    "difficulty": "MEDIUM",
+    "question": "What bread-like food did God provide each morning for Israel in the wilderness?",
+    "answer": "Manna",
+    "acceptedAnswers": [],
+    "explanation": "The house of Israel called it manna; it was like coriander seed, white, and tasted like wafers with honey.",
+    "reference": "Exodus 16:31, 35",
+    "hint": "Its name means 'What is it?'"
+  },
+  {
+    "id": "BE-004",
+    "category": "Bible Events",
+    "difficulty": "MEDIUM",
+    "question": "How many days and nights was Jonah inside the great fish?",
+    "answer": "Three",
+    "acceptedAnswers": [
+      "3",
+      "Three days",
+      "3 days",
+      "Three days and three nights"
+    ],
+    "explanation": "Jonah was in the belly of the fish three days and three nights.",
+    "reference": "Jonah 1:17",
+    "hint": "Jesus compared it to his time in the tomb."
+  },
+  {
+    "id": "BE-005",
+    "category": "Bible Events",
+    "difficulty": "MEDIUM",
+    "question": "What did Moses lift up on a pole so that people bitten by snakes could look at it and live?",
+    "answer": "A bronze serpent",
+    "acceptedAnswers": [
+      "Bronze serpent",
+      "Bronze snake",
+      "Brass serpent",
+      "Brazen serpent",
+      "Serpent",
+      "Snake",
+      "Serpent of brass"
+    ],
+    "explanation": "Moses made a serpent of bronze and put it on a pole; whoever looked at it lived.",
+    "reference": "Numbers 21:8-9",
+    "hint": "It was made of metal."
+  },
+  {
+    "id": "BE-006",
+    "category": "Bible Events",
+    "difficulty": "HARD",
+    "question": "Which feast remembers the night the Lord passed over the Israelites' houses in Egypt?",
+    "answer": "Passover",
+    "acceptedAnswers": [
+      "Pesach",
+      "The Passover",
+      "Feast of Passover"
+    ],
+    "explanation": "The blood on the doorposts was a sign, and the Lord passed over those houses.",
+    "reference": "Exodus 12:11-13",
+    "hint": "A lamb was eaten in haste."
+  },
+  {
+    "id": "BE-007",
+    "category": "Bible Events",
+    "difficulty": "HARD",
+    "question": "How many men did Gideon take to defeat the Midianites?",
+    "answer": "300",
+    "acceptedAnswers": [
+      "Three hundred",
+      "300 men"
+    ],
+    "explanation": "The Lord said, 'By the three hundred men that lapped I will save you.'",
+    "reference": "Judges 7:7",
+    "hint": "They were chosen by how they drank water."
+  },
+  {
+    "id": "BE-008",
+    "category": "Bible Events",
+    "difficulty": "HARD",
+    "question": "Which judge of Israel lost his great strength when his hair was cut?",
+    "answer": "Samson",
+    "acceptedAnswers": [
+      "Sampson"
+    ],
+    "explanation": "Delilah had a man shave off the seven locks of his head, and his strength left him.",
+    "reference": "Judges 16:19",
+    "hint": "Delilah betrayed him."
+  },
+  {
+    "id": "BE-009",
+    "category": "Bible Events",
+    "difficulty": "HARD",
+    "question": "How many people were saved in Noah's ark?",
+    "answer": "Eight",
+    "acceptedAnswers": [
+      "8",
+      "Eight people",
+      "8 people"
+    ],
+    "explanation": "In the ark a few, that is, eight souls, were saved through water.",
+    "reference": "Genesis 7:13; 1 Peter 3:20",
+    "hint": "Noah, his wife, three sons and their wives."
+  },
+  {
+    "id": "BE-010",
+    "category": "Bible Events",
+    "difficulty": "EXPERT",
+    "question": "Which Babylonian king saw a hand writing on the wall during his feast?",
+    "answer": "Belshazzar",
+    "acceptedAnswers": [
+      "Belshazar",
+      "Balthasar",
+      "Baltasar"
+    ],
+    "explanation": "During Belshazzar's feast, fingers of a man's hand wrote on the wall of the palace.",
+    "reference": "Daniel 5:1, 5",
+    "hint": "Daniel read the words 'Mene, Mene, Tekel, Upharsin'."
+  },
+  {
+    "id": "BE-011",
+    "category": "Bible Events",
+    "difficulty": "EXPERT",
+    "question": "According to Exodus, how many years did the Israelites live in Egypt?",
+    "answer": "430",
+    "acceptedAnswers": [
+      "Four hundred thirty",
+      "Four hundred and thirty",
+      "430 years"
+    ],
+    "explanation": "The sojourning of the children of Israel in Egypt was four hundred and thirty years.",
+    "reference": "Exodus 12:40-41",
+    "hint": "More than four centuries."
+  },
+  {
+    "id": "DQ-001",
+    "category": "Difficult Bible Questions",
+    "difficulty": "MEDIUM",
+    "question": "How many books are in the Protestant Bible?",
+    "answer": "66",
+    "acceptedAnswers": [
+      "Sixty six",
+      "Sixty-six"
+    ],
+    "explanation": "The Protestant canon has 39 Old Testament and 27 New Testament books.",
+    "reference": "Genesis to Revelation (Protestant canon)",
+    "hint": "39 plus 27."
+  },
+  {
+    "id": "DQ-002",
+    "category": "Difficult Bible Questions",
+    "difficulty": "HARD",
+    "question": "How many books are in the New Testament?",
+    "answer": "27",
+    "acceptedAnswers": [
+      "Twenty seven",
+      "Twenty-seven"
+    ],
+    "explanation": "The New Testament has 27 books, from Matthew to Revelation.",
+    "reference": "Matthew to Revelation",
+    "hint": "Between 25 and 30."
+  },
+  {
+    "id": "DQ-003",
+    "category": "Difficult Bible Questions",
+    "difficulty": "HARD",
+    "question": "Which book of the Bible has the most chapters?",
+    "answer": "Psalms",
+    "acceptedAnswers": [
+      "Psalm",
+      "Book of Psalms",
+      "The Psalms"
+    ],
+    "explanation": "Psalms has 150 chapters, more than any other book.",
+    "reference": "Psalm 1; Psalm 150",
+    "hint": "It is a book of songs."
+  },
+  {
+    "id": "DQ-004",
+    "category": "Difficult Bible Questions",
+    "difficulty": "HARD",
+    "question": "What is the longest chapter in the Bible?",
+    "answer": "Psalm 119",
+    "acceptedAnswers": [
+      "Psalms 119",
+      "Ps 119",
+      "Psalm one hundred nineteen"
+    ],
+    "explanation": "Psalm 119 has 176 verses arranged by the letters of the Hebrew alphabet.",
+    "reference": "Psalm 119",
+    "hint": "It is an acrostic poem about God's word."
+  },
+  {
+    "id": "DQ-005",
+    "category": "Difficult Bible Questions",
+    "difficulty": "HARD",
+    "question": "Who was the mother of King Solomon?",
+    "answer": "Bathsheba",
+    "acceptedAnswers": [
+      "Bath-sheba",
+      "Bathshua",
+      "Bethsabee"
+    ],
+    "explanation": "David comforted Bathsheba his wife, and she bore a son and called his name Solomon.",
+    "reference": "2 Samuel 12:24",
+    "hint": "She had been the wife of Uriah the Hittite."
+  },
+  {
+    "id": "DQ-006",
+    "category": "Difficult Bible Questions",
+    "difficulty": "EXPERT",
+    "question": "Which left-handed judge killed King Eglon of Moab?",
+    "answer": "Ehud",
+    "acceptedAnswers": [
+      "Aod"
+    ],
+    "explanation": "Ehud, a left-handed Benjamite, killed the very fat King Eglon with a hidden dagger.",
+    "reference": "Judges 3:15-22",
+    "hint": "He was from the tribe of Benjamin."
+  },
+  {
+    "id": "DQ-007",
+    "category": "Difficult Bible Questions",
+    "difficulty": "EXPERT",
+    "question": "What was the name of Moses' wife?",
+    "answer": "Zipporah",
+    "acceptedAnswers": [
+      "Zippora",
+      "Sephora",
+      "Tzipporah"
+    ],
+    "explanation": "Jethro, the priest of Midian, gave Moses his daughter Zipporah.",
+    "reference": "Exodus 2:21",
+    "hint": "She was a daughter of the priest of Midian."
+  },
+  {
+    "id": "DQ-008",
+    "category": "Difficult Bible Questions",
+    "difficulty": "EXPERT",
+    "question": "Which king of Bashan, last of the giants, had a bed of iron?",
+    "answer": "Og",
+    "acceptedAnswers": [
+      "King Og",
+      "Og of Bashan"
+    ],
+    "explanation": "Og king of Bashan remained of the giants; his bedstead was a bedstead of iron.",
+    "reference": "Deuteronomy 3:11",
+    "hint": "His name has only two letters."
+  },
+  {
+    "id": "DQ-009",
+    "category": "Difficult Bible Questions",
+    "difficulty": "EXPERT",
+    "question": "Who was the father of Joshua?",
+    "answer": "Nun",
+    "acceptedAnswers": [],
+    "explanation": "The Lord spoke to Joshua the son of Nun, Moses' minister.",
+    "reference": "Joshua 1:1",
+    "hint": "Three letters, and a palindrome."
+  },
+  {
+    "id": "DQ-010",
+    "category": "Difficult Bible Questions",
+    "difficulty": "EXPERT",
+    "question": "Whose donkey spoke to him on the road?",
+    "answer": "Balaam",
+    "acceptedAnswers": [
+      "Balaam son of Beor",
+      "Balaam the son of Beor"
+    ],
+    "explanation": "The Lord opened the mouth of the donkey, and she spoke to Balaam.",
+    "reference": "Numbers 22:28",
+    "hint": "He was hired by King Balak to curse Israel."
+  },
+  {
+    "id": "DQ-011",
+    "category": "Difficult Bible Questions",
+    "difficulty": "EXPERT",
+    "question": "What Babylonian name was given to Daniel?",
+    "answer": "Belteshazzar",
+    "acceptedAnswers": [
+      "Beltshazzar",
+      "Belteshazar",
+      "Baltassar"
+    ],
+    "explanation": "The chief of the eunuchs gave Daniel the name Belteshazzar.",
+    "reference": "Daniel 1:7",
+    "hint": "It sounds a lot like the king who saw the writing on the wall."
+  },
+  {
+    "id": "DQ-012",
+    "category": "Difficult Bible Questions",
+    "difficulty": "EXPERT",
+    "question": "In which book does the command 'love your neighbour as yourself' first appear?",
+    "answer": "Leviticus",
+    "acceptedAnswers": [
+      "Book of Leviticus"
+    ],
+    "explanation": "Leviticus records the command that Jesus later called the second great commandment.",
+    "reference": "Leviticus 19:18",
+    "hint": "It is the third book of the Bible."
+  }
+]

@@ -1,0 +1,52 @@
+server:
+  port: ${PORT:8080}
+  shutdown: graceful
+
+spring:
+  application:
+    name: bible-auction
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5433}/${DB_NAME:bible_auction}}
+    username: ${DB_USERNAME:bible}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  # Comma-separated list of browser origins allowed for REST (CORS) and WebSocket handshakes.
+  # Patterns such as http://192.168.*.*:5173 are allowed for LAN play.
+  # On Render, RENDER_EXTERNAL_URL (the service's public https URL) is set automatically.
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,${RENDER_EXTERNAL_URL:}}
+  jwt:
+    # MUST be overridden in every non-local environment (at least 32 bytes).
+    secret: ${JWT_SECRET:local-dev-only-secret-change-me-please-0123456789}
+    player-token-hours: ${PLAYER_TOKEN_HOURS:12}
+    user-token-hours: ${USER_TOKEN_HOURS:168}
+  game:
+    question-reveal-seconds: 4
+    auction-reveal-seconds: 5
+    tie-break-seconds: 10
+    round-result-seconds: 15
+    host-grace-seconds: 6
+    idle-room-minutes: 60
+
+logging:
+  level:
+    com.bibleauction: INFO

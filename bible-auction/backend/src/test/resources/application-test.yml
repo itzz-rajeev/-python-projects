@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5433/bible_auction_test}
+    username: ${TEST_DB_USERNAME:bible}
+    password: ${TEST_DB_PASSWORD:}
+  flyway:
+    clean-disabled: false
+app:
+  game:
+    question-reveal-seconds: 1
+    auction-reveal-seconds: 1
+    tie-break-seconds: 2
+    round-result-seconds: 2
+    host-grace-seconds: 1

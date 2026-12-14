@@ -1,0 +1,37 @@
+# Render Blueprint for Bible Auction (bible-auction/ in this repository).
+# Dashboard -> New -> Blueprint -> pick this repo -> Apply.
+services:
+  - type: web
+    name: bible-auction
+    runtime: docker
+    plan: free
+    dockerfilePath: ./bible-auction/Dockerfile
+    dockerContext: ./bible-auction
+    healthCheckPath: /actuator/health
+    buildFilter:
+      paths:
+        - bible-auction/**
+    envVars:
+      - key: DB_HOST
+        fromDatabase: { name: bible-auction-db, property: host }
+      - key: DB_PORT
+        fromDatabase: { name: bible-auction-db, property: port }
+      - key: DB_NAME
+        fromDatabase: { name: bible-auction-db, property: database }
+      - key: DB_USERNAME
+        fromDatabase: { name: bible-auction-db, property: user }
+      - key: DB_PASSWORD
+        fromDatabase: { name: bible-auction-db, property: password }
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DB_POOL_SIZE
+        value: "5"
+      # Trust Render's proxy headers so rate limits see real client IPs and https is detected.
+      - key: SERVER_FORWARD_HEADERS_STRATEGY
+        value: native
+
+databases:
+  - name: bible-auction-db
+    plan: free
+    databaseName: bible_auction
+    user: bible

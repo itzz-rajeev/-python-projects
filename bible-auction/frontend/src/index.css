@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-night: #11101c;
+  --color-surface: #1d1a2e;
+  --color-surface-2: #282341;
+  --color-line: #3a3358;
+  --color-gold: #f4c95d;
+  --color-gold-deep: #c9962c;
+  --color-purple: #8b5cf6;
+  --color-purple-deep: #5b34c9;
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+  --color-ink: #f8fafc;
+  --color-muted: #a7a3c2;
+  --font-display: 'Bungee', 'Arial Black', system-ui, sans-serif;
+  --font-sans: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-night);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+.bg-stage {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(139, 92, 246, 0.35), transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, rgba(244, 201, 93, 0.18), transparent 60%),
+    radial-gradient(800px 600px at 50% 120%, rgba(91, 52, 201, 0.35), transparent 60%),
+    var(--color-night);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(180deg, #fff4c8 0%, #f4c95d 45%, #c9962c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glow-gold {
+  box-shadow: 0 0 0 1px rgba(244, 201, 93, 0.5), 0 0 28px rgba(244, 201, 93, 0.35);
+}
+
+.glow-purple {
+  box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.55), 0 0 28px rgba(139, 92, 246, 0.35);
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(40, 35, 65, 0.92), rgba(29, 26, 46, 0.95));
+  border: 1px solid var(--color-line);
+  border-radius: 1.5rem;
+}
+
+input[type='range'].bid-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-gold) var(--fill, 0%), #3a3358 var(--fill, 0%));
+  outline: none;
+}
+
+input[type='range'].bid-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 35%, #fff4c8, #f4c95d 55%, #c9962c);
+  border: 3px solid #6b4a10;
+  cursor: grab;
+  box-shadow: 0 0 16px rgba(244, 201, 93, 0.6);
+}
+
+input[type='range'].bid-slider::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: #f4c95d;
+  border: 3px solid #6b4a10;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
