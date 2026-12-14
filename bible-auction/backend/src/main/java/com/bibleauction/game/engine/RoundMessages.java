@@ -13,7 +13,7 @@ import com.bibleauction.game.domain.RoundState;
 /** Light-hearted headline for the round result screen. */
 @Component
 public class RoundMessages {
-    private final RandomGenerator random = RandomGenerator.getDefault();
+    private final RandomGenerator random = new java.util.Random();
 
     public String headline(GameRoom room, RoundState round, String winnerId) {
         List<AnswerAttempt> attempts = round.attempts();
