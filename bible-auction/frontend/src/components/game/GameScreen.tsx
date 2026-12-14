@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import { ChatPanel } from '../chat/ChatPanel';
 import { ReactionBar } from '../chat/ReactionBar';
+import { StageErrorBoundary } from '../ui/ErrorBoundary';
 import { Toasts } from '../ui/Toasts';
 import { AnsweringPanel } from './AnsweringPanel';
 import { AuctionReveal } from './AuctionReveal';
@@ -22,6 +23,7 @@ export function GameScreen() {
   const phase = game.phase;
   const round = game.round;
   const reactionTarget = round?.currentAnswererId ?? null;
+  const stageKey = `${round?.number ?? 0}:${phase}:${round?.currentAnswererId ?? ''}`;
 
   return (
     <div className="mx-auto max-w-6xl px-3 pb-28 sm:px-4">
@@ -31,8 +33,13 @@ export function GameScreen() {
       <div className="grid gap-4 lg:grid-cols-[1fr_300px]">
         <main className="flex flex-col gap-4">
           {round && phase !== 'ROUND_RESULT' && <QuestionCard question={round.question} roundNumber={round.number} totalRounds={game.settings.totalRounds} />}
-          <AnimatePresence mode="wait">
-            <motion.div key={phase + (round?.currentAnswererId ?? '')} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.25 }}>
+          {/*
+            No exit animation here on purpose: an exiting panel stays mounted and keeps reading live state
+            that already belongs to the next phase (e.g. results with no resolution yet), which crashed the page.
+            Each phase panel simply animates in; the error boundary resets on every phase change.
+          */}
+          <StageErrorBoundary resetKey={stageKey}>
+            <motion.div key={stageKey} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }}>
               {phase === 'QUESTION_REVEAL' && <RevealCountdown />}
               {phase === 'BIDDING' && <BiddingPanel />}
               {phase === 'TIE_BREAK' && <TieBreakPanel />}
@@ -40,7 +47,7 @@ export function GameScreen() {
               {phase === 'ANSWERING' && <AnsweringPanel />}
               {phase === 'ROUND_RESULT' && <RoundResults />}
             </motion.div>
-          </AnimatePresence>
+          </StageErrorBoundary>
           {phase !== 'ROUND_RESULT' && <PowerBar />}
         </main>
         <aside className="flex flex-col gap-4">

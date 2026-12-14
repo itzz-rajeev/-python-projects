@@ -13,8 +13,9 @@ export function RoundResults() {
   const pending = useGameStore((s) => s.pending.next);
   const offset = useGameStore((s) => s.clockOffset);
   const left = Math.ceil(useCountdown(game.phaseEndsAt, offset) / 1000);
-  const round = game.round!;
-  const res = round.resolution!;
+  const round = game.round;
+  const res = round?.resolution;
+  if (!round || !res) return null; // state has already moved on to the next round
   const byId = new Map(game.players.map((p) => [p.id, p]));
   const winner = res.winnerId ? byId.get(res.winnerId) : null;
   const last = game.roundNumber >= game.settings.totalRounds;
